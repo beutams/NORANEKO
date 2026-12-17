@@ -1,0 +1,2 @@
+# 每行是一条 LevelGroupDataRow JSON 记录。
+{"id":1,"name":"新 Group","objects":[]}

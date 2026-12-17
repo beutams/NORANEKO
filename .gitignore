@@ -8,6 +8,8 @@
 /[Uu]ser[Ss]ettings/
 /[Mm]emory[Cc]aptures/
 /[Rr]ecordings/
+/Assets/SceneDependencyCache/
+/Assets/SceneDependencyCache.meta
 
 # Generated IDE and solution files
 /.vs/
@@ -33,6 +35,7 @@
 *.DotSettings.user
 
 # Generated logs, crash reports and build packages
+/steam_appid.txt
 *.log
 *.tmp
 sysinfo.txt

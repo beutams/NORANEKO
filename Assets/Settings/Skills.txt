@@ -1,0 +1,2 @@
+# One GF DataTable row per skill.
+{"skillId":1,"entryActionId":1,"actions":[{"actionId":1,"actionType":"spawnProjectile","projectileDefinitionId":1,"onHitActionId":2,"speed":12,"radius":0.15,"lifetime":4},{"actionId":2,"actionType":"areaSearch","radius":2.5,"targetFilter":1,"perTargetActionId":3},{"actionId":3,"actionType":"damage","amount":20}]}

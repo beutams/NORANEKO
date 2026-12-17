@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UnityGameFramework>
+  <ResourceCollection>
+    <Resources>
+      <Resource Name="scenes/catalog" LoadType="0" Packed="True" />
+      <Resource Name="levels/data" LoadType="0" Packed="True" />
+      <Resource Name="ui/lobby" LoadType="0" Packed="True" />
+      <Resource Name="gameplay/data" LoadType="0" Packed="True" />
+    </Resources>
+    <Assets>
+      <Asset Guid="49ecfc6a25c940f3971d472750f5877a" ResourceName="scenes/catalog" />
+      <Asset Guid="247a779d670c40dcab57feb97013a0f1" ResourceName="levels/data" />
+      <Asset Guid="2a8a9eec13a74fd6bf625853e5871709" ResourceName="levels/data" />
+      <Asset Guid="0b7ca0bb2a2a1c90f3e715581d0cf1cf" ResourceName="ui/lobby" />
+      <Asset Guid="a068b417f3c3361e24cdeafb64b71f34" ResourceName="ui/lobby" />
+      <Asset Guid="6cd8427fb3d34bd9846849143940fd15" ResourceName="ui/lobby" />
+      <Asset Guid="02491152138c25c44a9e315b34171dba" ResourceName="gameplay/data" />
+      <Asset Guid="f848883b07ed4f3f85b1858d30680493" ResourceName="gameplay/data" />
+      <Asset Guid="1a4ecd07d0a2c5e48ba28b225e583ac4" ResourceName="gameplay/data" />
+      <Asset Guid="8c20e84126e78df439ae1b1950ac9db4" ResourceName="gameplay/data" />
+      <Asset Guid="d994f5d5ab1e484791ca3fb139596e9b" ResourceName="gameplay/data" />
+      <Asset Guid="2d51c511133c457bac0d4ce420f06637" ResourceName="gameplay/data" />
+    </Assets>
+  </ResourceCollection>
+</UnityGameFramework>

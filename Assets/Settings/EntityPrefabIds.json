@@ -1,0 +1,15 @@
+{
+    "nextId": 4,
+    "entries": [
+        {
+            "id": 2,
+            "guid": "f0a6243b19b24567a196bc64bdcf4005",
+            "active": true
+        },
+        {
+            "id": 3,
+            "guid": "bd84282cff274e63b5ca87210a68279d",
+            "active": true
+        }
+    ]
+}

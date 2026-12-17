@@ -1,0 +1,12 @@
+# Global configuration (GameFramework Config)
+0	Level.InitialId	int	1
+0	Stat.MoveSpeed.Min	float	0
+0	Stat.MoveSpeed.Max	float	100
+0	Stat.MaxHealth.Min	float	1
+0	Stat.MaxHealth.Max	float	1000000
+0	Stat.Defense.Min	float	0
+0	Stat.Defense.Max	float	1000000
+0	Stat.HealthRegen.Min	float	0
+0	Stat.HealthRegen.Max	float	1000000
+0	Stat.AttackPower.Min	float	0
+0	Stat.AttackPower.Max	float	1000000

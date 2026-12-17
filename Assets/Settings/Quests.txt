@@ -1,0 +1,2 @@
+# 每行是一条 QuestDataRow JSON 记录。
+{"id":1,"title":"测试任务","nodes":[{"id":"5e269e943a8a41469c5c79a41ae06b32","type":"basic","title":"基础节点","note":"","position":{"x":-205.0,"y":-158.0},"enemyKillCount":0,"prefabId":0,"levelGroupId":0}],"edges":[]}

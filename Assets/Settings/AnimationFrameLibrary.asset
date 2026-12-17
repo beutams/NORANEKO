@@ -1,0 +1,111 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29ef55df94d24009be4c302e70937376, type: 3}
+  m_Name: AnimationFrameLibrary
+  m_EditorClassIdentifier: 
+  tracks:
+  - path: Assets/Sprites/MageIdle/MageIdle_Down.anim
+    sprites:
+    - {fileID: 21300000, guid: b2e451ecb15e460b868352c319636cac, type: 3}
+    times:
+    - 0
+    flipTimes: []
+    flipValues: []
+    duration: 0.125
+    loop: 1
+  - path: Assets/Sprites/MageIdle/MageIdle_Left.anim
+    sprites:
+    - {fileID: 21300004, guid: b2e451ecb15e460b868352c319636cac, type: 3}
+    times:
+    - 0
+    flipTimes: []
+    flipValues: []
+    duration: 0.125
+    loop: 1
+  - path: Assets/Sprites/MageIdle/MageIdle_Right.anim
+    sprites:
+    - {fileID: 21300006, guid: b2e451ecb15e460b868352c319636cac, type: 3}
+    times:
+    - 0
+    flipTimes: []
+    flipValues: []
+    duration: 0.125
+    loop: 1
+  - path: Assets/Sprites/MageIdle/MageIdle_Up.anim
+    sprites:
+    - {fileID: 21300002, guid: b2e451ecb15e460b868352c319636cac, type: 3}
+    times:
+    - 0
+    flipTimes: []
+    flipValues: []
+    duration: 0.125
+    loop: 1
+  - path: Assets/Sprites/MageWalk/MageWalk_Down.anim
+    sprites:
+    - {fileID: 21300000, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300002, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300004, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300006, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    times:
+    - 0
+    - 0.125
+    - 0.25
+    - 0.375
+    flipTimes: []
+    flipValues: []
+    duration: 0.5
+    loop: 1
+  - path: Assets/Sprites/MageWalk/MageWalk_Left.anim
+    sprites:
+    - {fileID: 21300016, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300018, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300020, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300022, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    times:
+    - 0
+    - 0.125
+    - 0.25
+    - 0.375
+    flipTimes: []
+    flipValues: []
+    duration: 0.5
+    loop: 1
+  - path: Assets/Sprites/MageWalk/MageWalk_Right.anim
+    sprites:
+    - {fileID: 21300024, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300026, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300028, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300030, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    times:
+    - 0
+    - 0.125
+    - 0.25
+    - 0.375
+    flipTimes: []
+    flipValues: []
+    duration: 0.5
+    loop: 1
+  - path: Assets/Sprites/MageWalk/MageWalk_Up.anim
+    sprites:
+    - {fileID: 21300008, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300010, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300012, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    - {fileID: 21300014, guid: 27ebfbdaa7c441958236c63aacd3c47d, type: 3}
+    times:
+    - 0
+    - 0.125
+    - 0.25
+    - 0.375
+    flipTimes: []
+    flipValues: []
+    duration: 0.5
+    loop: 1

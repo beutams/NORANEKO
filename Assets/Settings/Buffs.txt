@@ -1,0 +1,2 @@
+# One GF DataTable row per Buff. The table is intentionally empty until Buff definitions are authored.
+# {"buffId":1,"durationTicks":120,"maxStacks":3,"stackRule":"Independent","modifies":[{"modifyId":1,"modifyType":"attribute","attribute":"movement.speed","percentBonus":0.1,"flatBonus":0},{"modifyId":2,"modifyType":"intervalEvent","intervalTicks":30,"skillId":1},{"modifyId":3,"modifyType":"eventReaction","eventType":"Damage","ownerRole":"Target","skillId":1,"probability":1,"cooldownTicks":10,"maxTriggerCount":0}]}

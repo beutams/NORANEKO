@@ -1,0 +1,3 @@
+# GF DataTable - Animation sets
+# AnimationSetNextId: 2
+{"id":1,"title":"Mage","animations":[{"name":"Idle","mode":2,"clip":"","front":"Assets/Sprites/MageIdle/MageIdle_Down.anim","back":"Assets/Sprites/MageIdle/MageIdle_Up.anim","left":"Assets/Sprites/MageIdle/MageIdle_Left.anim","right":"Assets/Sprites/MageIdle/MageIdle_Right.anim"},{"name":"Walk","mode":2,"clip":"","front":"Assets/Sprites/MageWalk/MageWalk_Down.anim","back":"Assets/Sprites/MageWalk/MageWalk_Up.anim","left":"Assets/Sprites/MageWalk/MageWalk_Left.anim","right":"Assets/Sprites/MageWalk/MageWalk_Right.anim"}]}
